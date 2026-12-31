@@ -12,7 +12,9 @@
 
 ## 내 컴퓨터에서 쓰기
 
-파이썬 3.12에서 확인했습니다. Code 단추의 Download ZIP으로 내려받아 압축을 풀고, 그 폴더에서 실행합니다.
+파이썬 3.12에서 확인했습니다. 맥에서는 `brew install libomp`를 먼저 실행합니다. 이것이 없으면 XGBoost와 LightGBM을 불러오지 못합니다.
+
+Code 단추의 Download ZIP으로 내려받아 압축을 풀고, 그 폴더에서 실행합니다.
 
 ```
 pip install -r requirements.txt notebook
