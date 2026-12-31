@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AICE Associate 코드부터 모의고사까지 실습 자료</title>
+<style>
+:root{--pink:#ff8fb8;--ink:#0b0c0e}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.in{max-width:820px;margin:0 auto;padding:0 20px}
+header{background:var(--pink);padding:48px 0 40px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.25;margin:0 0 12px}
+header p{margin:0}
+.note{background:var(--ink);color:#fff;padding:14px 0}
+.note p{margin:0}
+h2{font-size:22px;margin:44px 0 8px}
+ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 0;border-bottom:1px solid #dcdde1}
+.no{width:44px;font-weight:700}
+.t{flex:1 1 220px}
+a{color:var(--ink)}
+li a{background:var(--pink);border:1px solid var(--pink);border-radius:4px;padding:4px 12px;text-decoration:none;font-weight:600;font-size:15px}
+li a.line{background:#fff;border-color:var(--ink)}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+pre{background:var(--ink);color:#fff;padding:14px 16px;border-radius:4px;overflow-x:auto;font:14px/1.6 D2Coding,Consolas,monospace}
+code{font-family:D2Coding,Consolas,monospace;overflow-wrap:anywhere}
+footer.in{padding-top:40px;padding-bottom:32px;font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="in"><h1>AICE Associate 코드부터 모의고사까지</h1><p>책에 실린 코드와 모의고사를 노트북으로 여는 곳입니다.</p></div></header>
+<div class="note"><div class="in"><p>데이터는 모두 새로 만든 가상 데이터입니다. 이 자료는 AICE 시행 기관과 관계없습니다.</p></div></div>
+<main class="in">
+<h2>쓰는 법</h2>
+<p>아래에서 노트북을 코랩으로 열고 맨 위 칸부터 실행합니다. 첫 칸이 데이터를 내려받습니다. 내 컴퓨터에서는 <a href="https://github.com/eminoart/aice-exam">저장소</a>를 내려받아 압축을 풀고 그 폴더에서 두 줄을 실행합니다.</p>
+<pre>pip install -r requirements.txt notebook
+jupyter notebook</pre>
+<h2>이론 장</h2>
+<ul>
+<li><span class="no">1장</span><span class="t">노트북 화면과 라이브러리</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch01.ipynb">코랩에서 열기</a></li>
+<li><span class="no">2장</span><span class="t">넘파이와 판다스 기본</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch02.ipynb">코랩에서 열기</a></li>
+<li><span class="no">3장</span><span class="t">데이터 불러오기와 품질 점검</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch03.ipynb">코랩에서 열기</a></li>
+<li><span class="no">4장</span><span class="t">선택·정렬·집계·병합</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch04.ipynb">코랩에서 열기</a></li>
+<li><span class="no">5장</span><span class="t">맷플롯립과 시본 시각화</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch05.ipynb">코랩에서 열기</a></li>
+<li><span class="no">6장</span><span class="t">상관관계와 탐색 결과 해석</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch06.ipynb">코랩에서 열기</a></li>
+<li><span class="no">7장</span><span class="t">결측값·이상값·불필요한 열</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch07.ipynb">코랩에서 열기</a></li>
+<li><span class="no">8장</span><span class="t">인코딩과 파생 변수</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch08.ipynb">코랩에서 열기</a></li>
+<li><span class="no">9장</span><span class="t">데이터 분할과 스케일링</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch09.ipynb">코랩에서 열기</a></li>
+<li><span class="no">10장</span><span class="t">머신러닝 기본 모델</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch10.ipynb">코랩에서 열기</a></li>
+<li><span class="no">11장</span><span class="t">모델 평가와 새 데이터 예측</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch11.ipynb">코랩에서 열기</a></li>
+<li><span class="no">12장</span><span class="t">앙상블 모델과 성능 개선</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch12.ipynb">코랩에서 열기</a></li>
+<li><span class="no">13장</span><span class="t">딥러닝 1: 신경망 만들기와 학습</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch13.ipynb">코랩에서 열기</a></li>
+<li><span class="no">14장</span><span class="t">딥러닝 2: 과적합 방지와 결과 비교</span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/ch14.ipynb">코랩에서 열기</a></li>
+</ul>
+<h2>모의고사</h2>
+<p>문제 노트북에서 90분을 재고 푼 뒤 답안 노트북과 견줍니다.</p>
+<ul>
+<li><span class="no">1회</span><span class="t"><code>mock1_library.csv</code></span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock1.ipynb">문제</a><a class="line" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock1_answer.ipynb">답안</a></li>
+<li><span class="no">2회</span><span class="t"><code>mock2_energy.csv</code></span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock2.ipynb">문제</a><a class="line" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock2_answer.ipynb">답안</a></li>
+<li><span class="no">3회</span><span class="t"><code>mock3_parcel.csv</code></span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock3.ipynb">문제</a><a class="line" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock3_answer.ipynb">답안</a></li>
+<li><span class="no">4회</span><span class="t"><code>mock4_camera.csv</code></span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock4.ipynb">문제</a><a class="line" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock4_answer.ipynb">답안</a></li>
+<li><span class="no">5회</span><span class="t"><code>mock5_bean.csv</code></span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock5.ipynb">문제</a><a class="line" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock5_answer.ipynb">답안</a></li>
+<li><span class="no">6회</span><span class="t"><code>mock6_pool.csv</code></span><a class="" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock6.ipynb">문제</a><a class="line" href="https://colab.research.google.com/github/eminoart/aice-exam/blob/main/mock6_answer.ipynb">답안</a></li>
+</ul>
+</main>
+<footer class="in">책의 출력은 파이썬 3.12, 판다스 2.2.3, 사이킷런 1.5.2, 텐서플로 2.19.1에서 얻었습니다.</footer>
+</body>
+</html>

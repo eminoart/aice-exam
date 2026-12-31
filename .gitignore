@@ -1,0 +1,6 @@
+# 노트북을 실행하면 생기는 파일
+.ipynb_checkpoints/
+*.keras
+*.pkl
+*.png
+/*.csv
